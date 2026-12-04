@@ -1,39 +1,107 @@
-# Hi, I'm PrayerT 👋
+<div align="center">
+  <img src="./assets/hero-banner.svg" alt="PrayerT — Full-Stack and AI Agent Infrastructure Engineer" width="100%" />
+</div>
 
-**Full-Stack & AI Agent Infrastructure Engineer** — building production multi-agent runtimes, MCP tooling, full-stack web apps, and pragmatic developer utilities.
-
-- **Primary Stack:** `Python` (`FastAPI`, `Django`, `Flask`, `Celery`, `Temporal`) · `TypeScript` / `JavaScript` (`React`, `Next.js`, `Tailwind CSS`) · `Docker`
-- **Core Focus:** Multi-Agent Orchestration & Sandboxed Runtimes · MCP Servers & Skills · Multi-LLM Routing & Billing · Full-Stack Engineering
-- **Open to:** Open-source bounties, bug fixes, integrations, and backend/AI infrastructure collaborations
-
----
-
-## Flagship Production Work — HiveCore (Multi-Agent Platform, Open-Sourced)
-
-Co-built and shipped **HiveCore**, a production-deployed multi-agent collaborative software engineering platform (now archived & open-sourced under [`Hiveagents-ones`](https://github.com/Hiveagents-ones)):
-
-| Component | Repository | Highlights & My Contributions |
-| :--- | :--- | :--- |
-| **Orchestration Backend** | **[Hiveagents-ones/hivecore-backend](https://github.com/Hiveagents-ones/hivecore-backend)** | `Python` · `FastAPI` · `Django` · `Celery` · `MCP` — Plan-critique adversarial revision loop, DB-driven multi-LLM provider routing & pricing, Celery orphan task watchdog, automated `/verify` acceptance workflow & MCP server |
-| **Sandboxed Agent Runtime** | **[Hiveagents-ones/hive_runtime](https://github.com/Hiveagents-ones/hive_runtime)** | `Python` · `Docker` · `Shell` — Isolated container & sidecar execution runtime, `PreToolUse` security guard hooks (including Bash), supervisor backoff & `/verify` slash command integration |
-| **Collaborative Workspace** | **[Hiveagents-ones/Hive](https://github.com/Hiveagents-ones/Hive)** | `TypeScript` · `React` · `Tailwind CSS` — Lead frontend contributor (156+ commits), real-time multi-agent workspace, artifact preview & end-to-end Playwright suite |
-| **Admin & LLM Console** | **[Hiveagents-ones/hive-admin](https://github.com/Hiveagents-ones/hive-admin)** | `TypeScript` · `React` — Operations, billing & LLM configuration management console |
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-FastAPI%20%C2%B7%20Django%20%C2%B7%20Celery-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-React%20%C2%B7%20Next.js-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/AI%20Agents-MCP%20%C2%B7%20Multi--LLM-0F172A?style=for-the-badge&logo=anthropic&logoColor=818CF8" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Runtime-Docker%20%C2%B7%20Temporal-0F172A?style=for-the-badge&logo=docker&logoColor=34D399" alt="Docker & Temporal" />
+  <img src="https://img.shields.io/badge/Data-PostgreSQL%20%C2%B7%20Redis-0F172A?style=for-the-badge&logo=postgresql&logoColor=7DD3FC" alt="PostgreSQL & Redis" />
+</p>
 
 ---
 
-## Featured Personal Open-Source Projects
+### Flagship Production System — HiveCore *(Open-Sourced)*
 
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| **[Showra](https://github.com/PrayerT/Showra)** | `Python` · `TypeScript` · `Next.js` · `MCP` · `Temporal` | Warehouse-native product asset, catalog & showroom platform with MCP/Skills & agent workflows |
-| **[intel-engine](https://github.com/PrayerT/intel-engine)** | `Python` · `React` | Demand-driven cross-border intelligence engine with automated source discovery & credibility scoring |
-| **[retro-sfx-gen](https://github.com/PrayerT/retro-sfx-gen)** | `Python` | Pure-Python, zero-dependency procedural synthesizer for 8-bit / chiptune game sound effects |
-| **[zicash-dashboard](https://github.com/PrayerT/zicash-dashboard)** | `TypeScript` · `React` · `ECharts` | Retail ERP analytics dashboard with interactive charts and responsive layout |
-| **[warehouse_manager](https://github.com/PrayerT/warehouse_manager)** | `Python` · `Flask` | Lightweight web-based warehouse management & serial barcode printing system |
-| **[subtitle-tools](https://github.com/PrayerT/subtitle-tools)** | `HTML` · `JavaScript` | 100% client-side SRT/VTT/SBV subtitle converter & timing shifter |
+> Production-deployed multi-agent collaborative software engineering platform, now archived & open-sourced under **[`Hiveagents-ones`](https://github.com/Hiveagents-ones)**.
+
+<div align="center">
+  <img src="./assets/hivecore-arch.svg" alt="HiveCore Multi-Agent Architecture" width="100%" />
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hiveagents-ones/hivecore-backend"><strong>Hiveagents-ones/hivecore-backend</strong></a><br/>
+      <sub><code>Python</code> · <code>FastAPI</code> · <code>Django</code> · <code>Celery</code> · <code>MCP</code></sub><br/><br/>
+      Multi-agent orchestration engine with a plan-critique adversarial revision loop, DB-driven multi-LLM routing &amp; pricing, Celery orphan watchdog, and automated <code>/verify</code> acceptance gates.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hiveagents-ones/hive_runtime"><strong>Hiveagents-ones/hive_runtime</strong></a><br/>
+      <sub><code>Python</code> · <code>Docker</code> · <code>Shell</code> · <code>Sidecar</code></sub><br/><br/>
+      Sandboxed container &amp; sidecar execution runtime for autonomous agents with <code>PreToolUse</code> security guard hooks (including Bash), supervisor backoff, and <code>/verify</code> slash-command integration.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hiveagents-ones/Hive"><strong>Hiveagents-ones/Hive</strong></a><br/>
+      <sub><code>TypeScript</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>Playwright</code></sub><br/><br/>
+      Real-time collaborative multi-agent web workspace (lead frontend contributor with 156+ commits), featuring live artifact previews and full E2E verification.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hiveagents-ones/hive-admin"><strong>Hiveagents-ones/hive-admin</strong></a><br/>
+      <sub><code>TypeScript</code> · <code>React</code> · <code>Admin Console</code></sub><br/><br/>
+      Operations, billing, and dynamic LLM provider configuration console for managing runtime deployments.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Tech Stack
+### Featured Open-Source Projects
 
-`Python` · `FastAPI` · `Django` · `Celery` · `Temporal` · `TypeScript` · `React` · `Next.js` · `PostgreSQL` · `Redis` · `Docker` · `Linux`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PrayerT/Showra"><strong>PrayerT/Showra</strong></a><br/>
+      <sub><code>Python</code> · <code>TypeScript</code> · <code>Next.js</code> · <code>MCP</code> · <code>Temporal</code></sub><br/><br/>
+      Warehouse-native product asset, catalog &amp; showroom platform featuring an MCP server, agent skills, Temporal workflows, and multi-service Docker/Terraform infra.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PrayerT/intel-engine"><strong>PrayerT/intel-engine</strong></a><br/>
+      <sub><code>Python</code> · <code>React</code> · <code>AI Agents</code></sub><br/><br/>
+      Demand-driven cross-border market intelligence engine with automated source discovery, credibility scoring, and full unit-test coverage.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PrayerT/retro-sfx-gen"><strong>PrayerT/retro-sfx-gen</strong></a><br/>
+      <sub><code>Python</code> · <code>Zero-Dependency</code> · <code>Audio DSP</code></sub><br/><br/>
+      Pure-Python procedural audio synthesizer for 8-bit and chiptune game sound effects with zero external dependencies.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PrayerT/zicash-dashboard"><strong>PrayerT/zicash-dashboard</strong></a><br/>
+      <sub><code>TypeScript</code> · <code>React</code> · <code>Tailwind CSS</code> · <code>ECharts</code></sub><br/><br/>
+      Modern retail ERP analytics dashboard with interactive charts, geo maps, and responsive layouts.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PrayerT/warehouse_manager"><strong>PrayerT/warehouse_manager</strong></a><br/>
+      <sub><code>Python</code> · <code>Flask</code> · <code>Barcode</code></sub><br/><br/>
+      Lightweight web-based warehouse management system with serial barcode generation and thermal printer integration.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/PrayerT/subtitle-tools"><strong>PrayerT/subtitle-tools</strong></a><br/>
+      <sub><code>HTML</code> · <code>JavaScript</code> · <code>100% Client-Side</code></sub><br/><br/>
+      Zero-upload browser utility for converting SRT/VTT/SBV subtitles and shifting timestamps locally.
+    </td>
+  </tr>
+</table>
+
+---
+
+### Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrayerT/PrayerT/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PrayerT/PrayerT/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/PrayerT/PrayerT/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="./assets/footer-wave.svg" alt="Built by PrayerT" width="100%" />
+</div>

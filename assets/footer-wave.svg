@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="PrayerT Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D1A" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D1A" />
+    </linearGradient>
+    <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <style>
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulseLine {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    .wave { animation: pulseLine 3.5s ease-in-out infinite; }
+  </style>
+  <rect x="2" y="2" width="1196" height="96" rx="14" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.5" />
+  <path d="M 2 32 Q 300 8, 600 32 T 1198 32" fill="none" stroke="url(#waveLine)" stroke-width="2" class="wave" />
+  <text x="600" y="64" text-anchor="middle" class="font-mono" font-size="13" font-weight="600" fill="#94A3B8">
+    Built by <tspan fill="#F8FAFC">PrayerT</tspan>  ·  Python · TypeScript · Multi-Agent Systems  ·  <tspan fill="#34D399">Open for OSS Bounties</tspan>
+  </text>
+</svg>
