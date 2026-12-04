@@ -1,22 +1,27 @@
 # Hi, I'm PrayerT 👋
 
-**Full-Stack & AI Agent Infrastructure Engineer** — building agent runtimes, MCP tooling, full-stack web apps, and pragmatic developer utilities.
+**Full-Stack & AI Agent Infrastructure Engineer** — building production multi-agent runtimes, MCP tooling, full-stack web apps, and pragmatic developer utilities.
 
 - **Primary Stack:** `Python` (`FastAPI`, `Django`, `Flask`, `Celery`, `Temporal`) · `TypeScript` / `JavaScript` (`React`, `Next.js`, `Tailwind CSS`) · `Docker`
-- **Core Focus:** AI Agent Orchestration & Sandboxed Execution · MCP Servers & Skills · Multi-LLM Routing · Full-Stack Product Engineering
+- **Core Focus:** Multi-Agent Orchestration & Sandboxed Runtimes · MCP Servers & Skills · Multi-LLM Routing & Billing · Full-Stack Engineering
 - **Open to:** Open-source bounties, bug fixes, integrations, and backend/AI infrastructure collaborations
 
 ---
 
-## What I Build
+## Flagship Production Work — HiveCore (Multi-Agent Platform, Open-Sourced)
 
-- **AI Agent Runtime & Orchestration** — Contributed to production multi-agent backends (`Hiveagents-ones/hivecore-backend`, `hive_runtime`, `Hive`), implementing FastAPI/Celery watchdogs, Docker sidecar tooling, plan-critique revision loops, and multi-provider LLM routing & pricing.
-- **MCP & Domain Platforms** — Designed and built [Showra](https://github.com/PrayerT/Showra), featuring an MCP surface, agent skills, Temporal workflows, Next.js storefronts, and multi-service Docker/Terraform deployment.
-- **Zero-Dependency Tools & Full-Stack Apps** — Built browser-native and lightweight Python utilities including [intel-engine](https://github.com/PrayerT/intel-engine), [retro-sfx-gen](https://github.com/PrayerT/retro-sfx-gen), [subtitle-tools](https://github.com/PrayerT/subtitle-tools), and [zicash-dashboard](https://github.com/PrayerT/zicash-dashboard).
+Co-built and shipped **HiveCore**, a production-deployed multi-agent collaborative software engineering platform (now archived & open-sourced under [`Hiveagents-ones`](https://github.com/Hiveagents-ones)):
+
+| Component | Repository | Highlights & My Contributions |
+| :--- | :--- | :--- |
+| **Orchestration Backend** | **[Hiveagents-ones/hivecore-backend](https://github.com/Hiveagents-ones/hivecore-backend)** | `Python` · `FastAPI` · `Django` · `Celery` · `MCP` — Plan-critique adversarial revision loop, DB-driven multi-LLM provider routing & pricing, Celery orphan task watchdog, automated `/verify` acceptance workflow & MCP server |
+| **Sandboxed Agent Runtime** | **[Hiveagents-ones/hive_runtime](https://github.com/Hiveagents-ones/hive_runtime)** | `Python` · `Docker` · `Shell` — Isolated container & sidecar execution runtime, `PreToolUse` security guard hooks (including Bash), supervisor backoff & `/verify` slash command integration |
+| **Collaborative Workspace** | **[Hiveagents-ones/Hive](https://github.com/Hiveagents-ones/Hive)** | `TypeScript` · `React` · `Tailwind CSS` — Lead frontend contributor (156+ commits), real-time multi-agent workspace, artifact preview & end-to-end Playwright suite |
+| **Admin & LLM Console** | **[Hiveagents-ones/hive-admin](https://github.com/Hiveagents-ones/hive-admin)** | `TypeScript` · `React` — Operations, billing & LLM configuration management console |
 
 ---
 
-## Featured Open-Source Projects
+## Featured Personal Open-Source Projects
 
 | Project | Stack | Description |
 | :--- | :--- | :--- |
