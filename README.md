@@ -49,6 +49,18 @@
 
 ---
 
+### Open-Source Contributions — [Dreamshift](https://github.com/dreamshiftdev/dreamshift) (formerly Taskdesk)
+
+I contribute to the TypeScript backend of this self-hosted AI agent platform, focusing on scheduling, recovery and diagnostics.
+
+- **Codex reliability** · [Prevented tasks from acting on an interrupted response](https://github.com/dreamshiftdev/dreamshift/pull/5396) when a retry returned no output. Added [timeout diagnostics](https://github.com/dreamshiftdev/dreamshift/pull/5412) that identify the last stage reached without logging prompts or replies. In [40 controlled calls across two Linux users](https://github.com/dreamshiftdev/dreamshift/issues/4529#issuecomment-7864749548), all 18 induced timeouts reported the expected stage.
+- **Scheduling** · [Split placement retries by computer](https://github.com/dreamshiftdev/dreamshift/pull/5602) so a slow Git clone no longer blocks unrelated server work. [Fixed a race](https://github.com/dreamshiftdev/dreamshift/pull/1728) that let concurrent tasks exceed a paired computer’s task limit and [kept scheduled jobs from missing a run](https://github.com/dreamshiftdev/dreamshift/pull/1702) while another job checked its prerequisites.
+- **Upgrade testing** · [Added a GitHub Actions workflow](https://github.com/dreamshiftdev/dreamshift/pull/1705) that upgrades a stable server to a beta release on a fresh Ubuntu VM and verifies that user data survives.
+
+[View my merged pull requests →](https://github.com/dreamshiftdev/dreamshift/pulls?q=is%3Apr+is%3Amerged+author%3APrayerT)
+
+---
+
 ### Featured Open-Source Projects
 
 <table>
